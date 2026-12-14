@@ -35,8 +35,8 @@ The game runs automatically; you only control when to flip.
   cat and bat
 - **Readable two-lane design** — obstacles and fish coins telegraph the safe side
 - **6 obstacle types** — crates, barriers, bins, pipes, signs, and AC units
-- **4 pickups** — fish coins (combo score), shield, magnet, slow motion, plus
-  extra lives when you are low
+- **5 collectible types** — fish coins build combo score, plus shield, magnet,
+  slow motion, and extra-heart pickups
 - **Combo multiplier** up to ×5, with a timer bar
 - **Near-miss bonus** for skimming past an obstacle
 - **Escalating speed and 3 difficulty tiers** with hand-authored patterns
