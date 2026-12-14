@@ -2,6 +2,8 @@
 
 **Daycat by day. Nightbat by night.**
 
+**Play now:** <https://siddiqisulaiman70.github.io/flip-kitty/>
+
 A one-tap endless runner with a twist: tapping flips the whole world. Miso the
 street cat becomes a neon nightbat, gravity reverses, and the city changes from
 warm daylight to a purple neon night. Dodge rooftop obstacles on both sides,
@@ -74,7 +76,7 @@ game.js      entire game
 4. In a minute or two the game is live at:
 
    ```
-   https://<USER>.github.io/flip-kitty/
+   https://siddiqisulaiman70.github.io/flip-kitty/
    ```
 
 Use that public URL as the play link in the YouTube Playables interest form.

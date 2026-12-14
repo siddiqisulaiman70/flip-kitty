@@ -2106,6 +2106,9 @@ function drawMenu() {
 
   ctx.fillStyle = ink;
   font(16, '700');
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = 'rgba(24,13,42,.38)';
+  ctx.strokeText('Daycat by day. Nightbat by night.', W / 2, 300);
   ctx.fillText('Daycat by day. Nightbat by night.', W / 2, 300);
 
   ctx.fillStyle = m > 0.5 ? 'rgba(92,225,230,.25)' : 'rgba(120,70,40,.25)';
@@ -2153,8 +2156,11 @@ function drawMenu() {
   ctx.fillText('BEST  ' + fmt(G.best), W / 2, 608);
   ctx.textBaseline = 'alphabetic';
 
-  ctx.fillStyle = 'rgba(255,255,255,.55)';
+  ctx.fillStyle = 'rgba(255,255,255,.62)';
   font(12, '700');
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = 'rgba(24,13,42,.5)';
+  ctx.strokeText('TAP · CLICK · SPACE TO FLIP', W / 2, 688);
   ctx.fillText('TAP · CLICK · SPACE TO FLIP', W / 2, 688);
 
   drawTopButtons(false);
