@@ -2074,7 +2074,6 @@ function drawPillButton(rect, label, pulse) {
 /* ---------- screens ---------- */
 function drawMenu() {
   const m = G.mood;
-  const ink = mix(DAY.text, NIGHT.text, m);
   ctx.textAlign = 'center';
   ctx.textBaseline = 'alphabetic';
 
@@ -2104,10 +2103,10 @@ function drawMenu() {
   ctx.fillText('KITTY', W / 2, 258);
   ctx.restore();
 
-  ctx.fillStyle = ink;
+  ctx.fillStyle = 'rgba(255,255,255,.92)';
   font(16, '700');
-  ctx.lineWidth = 3;
-  ctx.strokeStyle = 'rgba(24,13,42,.38)';
+  ctx.lineWidth = 3.5;
+  ctx.strokeStyle = 'rgba(24,13,42,.55)';
   ctx.strokeText('Daycat by day. Nightbat by night.', W / 2, 300);
   ctx.fillText('Daycat by day. Nightbat by night.', W / 2, 300);
 
@@ -2156,12 +2155,13 @@ function drawMenu() {
   ctx.fillText('BEST  ' + fmt(G.best), W / 2, 608);
   ctx.textBaseline = 'alphabetic';
 
-  ctx.fillStyle = 'rgba(255,255,255,.62)';
+  const hintLight = m > 0.5;
+  ctx.fillStyle = hintLight ? 'rgba(255,255,255,.82)' : 'rgba(43,33,64,.8)';
   font(12, '700');
   ctx.lineWidth = 3;
-  ctx.strokeStyle = 'rgba(24,13,42,.5)';
-  ctx.strokeText('TAP · CLICK · SPACE TO FLIP', W / 2, 688);
-  ctx.fillText('TAP · CLICK · SPACE TO FLIP', W / 2, 688);
+  ctx.strokeStyle = hintLight ? 'rgba(24,13,42,.55)' : 'rgba(255,255,255,.6)';
+  ctx.strokeText('TAP · CLICK · SPACE TO FLIP', W / 2, 758);
+  ctx.fillText('TAP · CLICK · SPACE TO FLIP', W / 2, 758);
 
   drawTopButtons(false);
 }
